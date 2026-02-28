@@ -25,8 +25,8 @@ public class AllTasksInOne {
         System.out.println("a + b = " + (a + b));
         System.out.println("a - b = " + (a - b));
         System.out.println("a * b = " + (a * b));
-        System.out.println("a / b = " + (a / b)); // целочисленное деление
-        System.out.println("a % b = " + (a % b)); // остаток от деления
+        System.out.println("a / b = " + (a / b));
+        System.out.println("a % b = " + (a % b));
     }
 
     // Задание 1: Арифметические операции над int и double
